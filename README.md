@@ -1,8 +1,8 @@
 # Standup Alibi — one-line excuse for missing the morning standup
 
 [![make.fun competition](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/c/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
-[![make.fun rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg?type=rank)](https://make.fun/c/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
-[![make.fun reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg?type=reward)](https://make.fun/c/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![make.fun rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/lerrboyy/standup-alibi-one-line/rank.svg)](https://make.fun/c/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
+[![make.fun reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/lerrboyy/standup-alibi-one-line/reward.svg)](https://make.fun/c/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
 
 Entry for the [Standup Alibi Sprint](https://make.fun/c/u-lively-coyote-81-standup-alibi-sprint-7a5a6101) on make.fun — the funniest one-line excuse for missing the morning standup. $2 pot, 9 paid places, blind rounds.
 
